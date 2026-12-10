@@ -208,13 +208,14 @@ def leer_contactos() -> dict:
 
 
 def buscar_contacto(autor: str, contactos: dict) -> tuple[str, str]:
-    """Devuelve (nombre_corto, email o '') comparando palabras del nombre con el autor del post."""
+    """Devuelve (nombre para el saludo, email o ''). El nombre sale del autor del post (con tildes)."""
     sin_tildes = lambda s: S.unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    a = sin_tildes(S.re.sub(r"\(.*?\)", "", autor))
+    limpio = S.re.sub(r"\b(Lic|Dr|Dra|Ing)\.?\s*", "", S.re.sub(r"\(.*?\)", "", autor)).strip()
+    a = sin_tildes(limpio)
     for nombre, mail in contactos.items():
         if all(w in a for w in sin_tildes(nombre).split()):
-            return nombre, mail
-    return S.re.sub(r"\b(Lic|Dr|Dra|Ing)\.?\s*", "", S.re.sub(r"\(.*?\)", "", autor)).strip(), ""
+            return limpio, mail
+    return limpio, ""
 
 
 def abrir_redaccion(para: str, asunto: str, cuerpo: str):

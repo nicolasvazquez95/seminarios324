@@ -74,7 +74,7 @@ def escribir_proximo(d: dict) -> None:
 # -------------------------------------------------------------------- posts
 def _campo(fm: str, nombre: str):
     m = re.search(rf"^{nombre}:\s*(.+?)\s*$", fm, re.M)
-    return m.group(1).split("#")[0].strip().strip("\"'") if m else None
+    return m.group(1).split("#")[0].strip().strip("\"'").replace('\\"', '"') if m else None
 
 
 def leer_posts() -> list[dict]:
