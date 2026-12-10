@@ -7,9 +7,9 @@
   python nuevo.py receso     Deja la portada en receso (sin próximo seminario).
   python nuevo.py sinseminario  Anota un jueves sin seminario (feriado, sin quórum...).
   python nuevo.py pedir        Mails a oradores pidiendo slides/fotos/resumen (abre Gmail, no envía).
-  python nuevo.py pedirfotos   Mail a un organizador pidiendo las fotos que falten.
   python nuevo.py estado     Muestra qué hay anunciado y avisos pendientes.
 
+Opciones de `pedir`: --ver (solo mostrar), --solo=Nombre (un orador), --para=correo (prueba: todo va a ese mail).
 Opciones: --no-push (no hace commit/push), --yes (no pide confirmaciones).
 """
 import datetime as dt
@@ -251,6 +251,10 @@ def cmd_pedir():
     for p, falta in _pendientes():
         nombre, mail = buscar_contacto(p["author"], contactos)
         grupos.setdefault((nombre, mail), []).append((p, falta))
+    solo = next((a.split("=", 1)[1].lower() for a in sys.argv if a.startswith("--solo=")), None)
+    para = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--para=")), None)  # modo prueba
+    if solo:
+        grupos = {k: v for k, v in grupos.items() if solo in k[0].lower()}
     if not grupos:
         print("No hay nada pendiente.")
         return
@@ -269,21 +273,7 @@ def cmd_pedir():
         if ver:
             continue
         if si(f"¿Abro el borrador en Gmail para {nombre}? (no se envía solo)"):
-            abrir_redaccion(mail, asunto, cuerpo)
-
-
-def cmd_pedirfotos():
-    """Un mail a un organizador (ej. Paula) pidiendo las fotos de los seminarios sin foto."""
-    contactos = leer_contactos()
-    quien = preguntar("¿A quién? (nombre como figura en contactos.local.txt)", "Paula")
-    mail = next((m for n, m in contactos.items() if quien.lower() in n.lower()), "")
-    sin = [(p, f) for p, f in _pendientes() if "fotos" in f]
-    cuerpo = ("Hola!\n\nEstoy reconstruyendo la página de los seminarios y se me borraron las fotos de WhatsApp. "
-              "¿Tenés fotos de estos seminarios? Si podés, mandámelas (con la fecha en el nombre o en el mensaje):\n\n" +
-              "\n".join(f"- {p['date']:%d/%m/%Y}: {p['title']}" for p, _ in sin) + "\n\n¡Gracias!")
-    print(cuerpo)
-    if "--ver" not in sys.argv and si("¿Abro el borrador en Gmail?"):
-        abrir_redaccion(mail, "Fotos de los seminarios 324", cuerpo)
+            abrir_redaccion(para or mail, asunto, cuerpo)
 
 
 def cmd_estado():
@@ -294,7 +284,7 @@ def cmd_estado():
 
 
 COMANDOS = {"anunciar": cmd_anunciar, "archivar": cmd_archivar, "post": cmd_post,
-            "receso": cmd_receso, "sinseminario": cmd_sinseminario, "pedir": cmd_pedir, "pedirfotos": cmd_pedirfotos, "estado": cmd_estado}
+            "receso": cmd_receso, "sinseminario": cmd_sinseminario, "pedir": cmd_pedir, "estado": cmd_estado}
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
