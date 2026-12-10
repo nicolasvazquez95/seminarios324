@@ -2,6 +2,9 @@ project:
   type: website
   output-dir: docs
   pre-render: python scripts/prerender.py
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
 
 language:
     search-text-placeholder: "Buscar..."

@@ -12,6 +12,8 @@ Anteriormente, el sitio web fue construido con [Jekyll](https://jekyllrb.com/) y
 
 Puedes ver la versión en línea del sitio web en [https://nicolasvazquez95.github.io/seminarios324/](https://nicolasvazquez95.github.io/seminarios324/).
 
+> **¿Te hiciste cargo de la página?** Empezá por [`instrucciones/`](instrucciones/README.md).
+
 ## Cargar seminarios (flujo normal)
 
 Requiere Python 3 y Quarto. Desde la carpeta del repo:
@@ -30,6 +32,7 @@ El próximo seminario vive en `proximo.yml`; el contador de la portada se calcul
 
 ### Estructura
 
+- `instrucciones/`: guía para quien administre la página (instalación, flujo del año, traspaso).
 - `nuevo.py` y `scripts/`: herramientas de carga. `scripts/prerender.py` corre solo antes de cada `quarto render`.
 - `proximo.yml`: seminario anunciado. `_generated/`: bloques que arma el script (no se editan).
 - `posts/AAAA/`: un `.qmd` por seminario. `archivo.qmd`, `ideario.qmd`, `about.qmd`, `index.qmd`: páginas.
