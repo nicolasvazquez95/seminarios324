@@ -26,6 +26,8 @@ LUGAR_DEFAULT = "Oficina 324, FAMAF"
 HORA_DEFAULT = "14:00 hs"
 # Números que existen fuera de la secuencia de posts (están en archivo.qmd)
 NUMEROS_ESPECIALES = {6, 13}
+# Oradores de los seminarios sin post (los de archivo.qmd: invitados y "prohibidos"); cuentan en el contador.
+ORADORES_ESPECIALES = ["María Emilia Echeveste", "Bruno Buffa", "Nicolás Martin"]
 
 
 # ---------------------------------------------------------------- utilidades
@@ -206,7 +208,7 @@ def bloque_contador(hoy: dt.date | None = None) -> str:
     posts = leer_posts()
     nums = [p["numero"] for p in posts if p["numero"]]
     total = max(nums) if nums else len(posts)
-    oradores = set()
+    oradores = {o.lower() for o in ORADORES_ESPECIALES}
     for p in posts:
         for a in re.split(r",| y ", re.sub(r"\(.*?\)", "", p["author"])):
             if a.strip():
