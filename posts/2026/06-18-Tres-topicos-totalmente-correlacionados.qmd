@@ -1,0 +1,21 @@
+---
+title: "Tres tópicos totalmente no correlacionados"
+author: "Lic. Claudio Armas (CIEM-FAMAF)"
+date: "2026-06-18"
+numero: 26
+categories: [2026, charla distendida, variedad]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+Una charla sobre tres tópicos totalmente no correlacionados. Según palabras del propio orador: "una charla distendida".
+
+## Datos
+
+**Hora:** 14:00 hs
+
+**Lugar:** Oficina 324, FAMAF
+
+*Seminario #26*
+
+## El evento

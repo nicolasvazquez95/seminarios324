@@ -1,0 +1,7 @@
+# Próximo seminario. Lo lee la portada. Se edita con `python nuevo.py anunciar`
+# (o a mano: cada valor entre comillas dobles).
+estado: "anunciado"
+titulo: "La última del año: Brindis y cierre"
+orador: "Todo el equipo de seminarios 324"
+fecha: "2026-12-11"
+resumen: "El ya tradicional brindis de fin de año. Quien quiera participar, que responda el mail de la lista para estimar cuántas botellas comprar. Lo dulce lo trae cada quien. Volvemos en 2027."

@@ -131,7 +131,11 @@ function cargarDatos() {
       cancelAnimationFrame(animacionID);
       if (peces.length > 0) animar();
     })
-    .catch(e => console.error("Error cargando:", e));
+    .catch(e => {
+      console.error("Error cargando:", e);
+      document.getElementById('acuario').innerHTML =
+        '<p style="padding:20px; color:#a33;">No pude conectar con el ideario. Probá recargar la página en un rato.</p>';
+    });
 }
 
 // 2. Crear un Pez (Elemento flotante)
@@ -177,7 +181,12 @@ function crearPez(data) {
 function crearItemAtrapado(data) {
   const div = document.createElement('div');
   div.className = 'item-atrapado';
-  div.innerHTML = `<strong>${data.texto}</strong> <span style="color:#888; font-size:0.9em;">(Capturado por alguien, idea de ${data.autor})</span>`;
+  const fuerte = document.createElement('strong');
+  fuerte.textContent = data.texto;           // textContent: nunca interpretar HTML ajeno
+  const resto = document.createElement('span');
+  resto.style.cssText = 'color:#888; font-size:0.9em;';
+  resto.textContent = ` (Capturado por alguien, idea de ${data.autor})`;
+  div.append(fuerte, resto);
   document.getElementById('red').appendChild(div);
 }
 
@@ -285,7 +294,7 @@ cargarDatos();
 
 ## Ideario v0.1
 ### Instrucciones de uso
-El ideario es una heramienta interactiva para que todos los participantes de los seminarios puedan proponer y seleccionar temas para las presentaciones.
+El ideario es una herramienta interactiva para que todos los participantes de los seminarios puedan proponer y seleccionar temas para las presentaciones.
 
 - Las ideas del inconsciente colectivo "flotan".
 - Cualquiera puede subir ideas nuevas.

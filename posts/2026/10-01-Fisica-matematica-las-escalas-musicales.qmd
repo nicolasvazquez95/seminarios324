@@ -1,0 +1,21 @@
+---
+title: "Física y matemática de las escalas musicales"
+author: "Nicolás Vazquez (IFEG)"
+date: "2026-10-01"
+numero: 35
+categories: [2026, música, física, matemática]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+Mezclar dos cosas: lo que me gusta y lo que me da de comer. Algunos fundamentos físicos y matemáticos detrás de la construcción de las escalas musicales, entre otras cosas.
+
+## Datos
+
+**Hora:** 14:00 hs
+
+**Lugar:** Oficina 324, FAMAF
+
+*Seminario #35*
+
+## El evento

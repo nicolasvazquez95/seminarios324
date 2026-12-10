@@ -1,0 +1,21 @@
+---
+title: "Seminario del 5 de noviembre (por completar)"
+author: "Elena Godoy"
+date: "2026-11-05"
+numero: 38
+categories: [2026, por completar]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+*Seminario a cargo de Elena Godoy (13:15 en la oficina 324). No encontré el título ni el resumen en los mails. Completar.*
+
+## Datos
+
+**Hora:** 13:15 hs
+
+**Lugar:** Oficina 324, FAMAF
+
+*Seminario #38*
+
+## El evento

@@ -1,0 +1,21 @@
+---
+title: "Estafas piramidales y avestruces"
+author: "Marina Palacio (IFEG)"
+date: "2026-06-25"
+numero: 27
+categories: [2026, economía, estafas, animales]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+Un recorrido por el fascinante mundo de las estafas piramidales y por qué, en la historia de los grandes negocios, a veces un avestruz termina en el centro de la escena. Se aceptan inversores, no se aceptan reembolsos.
+
+## Datos
+
+**Hora:** 14:00 hs
+
+**Lugar:** Sala de Física Teórica, FAMAF
+
+*Seminario #27*
+
+## El evento

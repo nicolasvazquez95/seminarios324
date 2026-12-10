@@ -1,0 +1,9 @@
+# Jueves sin seminario (para que el script no los marque como huecos).
+# Formato: AAAA-MM-DD: motivo   o   AAAA-MM-DD..AAAA-MM-DD: motivo
+2026-03-05: suspendido por fuerza mayor
+2026-07-02..2026-07-30: receso invernal
+2026-10-15: marcha universitaria y congresos, sin quórum
+2026-10-22: marcha universitaria y congresos, sin quórum
+2026-03-26: sin seminario (no figura en el grupo)
+2026-04-02: feriado (Malvinas)
+2026-09-03: sin seminario (no figura en el grupo)

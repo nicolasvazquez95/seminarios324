@@ -1,0 +1,21 @@
+---
+title: "Conversatorio de noticias nacionales"
+author: "Lic. Agustín Taboada (IFEG-FAMAF)"
+date: "2026-08-13"
+numero: 29
+categories: [2026, actualidad, conversatorio, Argentina]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+Seminario en modalidad conversatorio: se pidió enviar propuestas de noticias nacionales al orador para discutirlas entre todos.
+
+## Datos
+
+**Hora:** 13:45 hs
+
+**Lugar:** Oficina 324, FAMAF
+
+*Seminario #29*
+
+## El evento

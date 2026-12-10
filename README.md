@@ -12,18 +12,26 @@ Anteriormente, el sitio web fue construido con [Jekyll](https://jekyllrb.com/) y
 
 Puedes ver la versión en línea del sitio web en [https://nicolasvazquez95.github.io/seminarios324/](https://nicolasvazquez95.github.io/seminarios324/).
 
-## Cómo contribuir
+## Cargar seminarios (flujo normal)
 
-La rama main contiene la versión en línea del sitio web.
-Para contribuir, por favor crea una nueva rama desde main, realiza tus cambios y luego abre un pull request para revisión. Antes de fusionar, asegúrate de que tu código sigue las convenciones del proyecto y que el sitio web se ve según lo esperado.
+Requiere Python 3 y Quarto. Desde la carpeta del repo:
 
-### Estructura del proyecto
+```powershell
+python nuevo.py anunciar   # pide los datos, arma el mail para la lista, actualiza la portada y publica
+python nuevo.py archivar   # después del seminario: crea el post (fotos y slides) y publica
+python nuevo.py post       # seminario ya dado / invitado, sin pasar por "anunciar"
+python nuevo.py receso     # portada sin próximo seminario
+python nuevo.py estado     # qué hay anunciado y avisos (huecos, posts por revisar)
+```
 
-- `index.qmd`: Página principal del sitio web.
-- `posts/`: Carpeta que contiene las publicaciones de los seminarios.
-- `about.qmd`: Página con información sobre el propósito del sitio web y su creador.
-- `archivo.qmd`: Página que lista todos los seminarios pasados.
-- `assets/`: Archivos estáticos como CSS, JavaScript e imágenes.
-- `_quarto.yml`: Archivo de configuración para Quarto.
-- `old_web/`: Carpeta que contiene la versión anterior del sitio web construido con Jekyll.
-- `README.md`: Este archivo de documentación.
+Cada comando compila con Quarto y pregunta antes de hacer commit y push. `--no-push` solo compila.
+El próximo seminario vive en `proximo.yml`; el contador de la portada se calcula solo desde los posts
+(campo `numero`). Los posts con `revisar: true` tienen contenido reconstruido de los mails.
+
+### Estructura
+
+- `nuevo.py` y `scripts/`: herramientas de carga. `scripts/prerender.py` corre solo antes de cada `quarto render`.
+- `proximo.yml`: seminario anunciado. `_generated/`: bloques que arma el script (no se editan).
+- `posts/AAAA/`: un `.qmd` por seminario. `archivo.qmd`, `ideario.qmd`, `about.qmd`, `index.qmd`: páginas.
+- `assets/`: imágenes, slides y fotos. `docs/`: sitio compilado (lo sirve GitHub Pages).
+- `_old_web/`: versión anterior en Jekyll.

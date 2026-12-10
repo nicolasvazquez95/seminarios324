@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  pre-render: python scripts/prerender.py
 
 language:
     search-text-placeholder: "Buscar..."

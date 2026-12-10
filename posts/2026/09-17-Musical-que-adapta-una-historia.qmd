@@ -1,0 +1,21 @@
+---
+title: "Un musical que adapta una historia antigua"
+author: "Judith Guzmán"
+date: "2026-09-17"
+numero: 33
+categories: [2026, música, teatro, historia]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+Presentación de un musical que adapta una historia antigua y que a la expositora le gusta mucho. (Título y detalles por confirmar.)
+
+## Datos
+
+**Hora:** 14:00 hs
+
+**Lugar:** Oficina 324, FAMAF
+
+*Seminario #33*
+
+## El evento

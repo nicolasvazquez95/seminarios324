@@ -1,1 +1,12 @@
 /* css styles */
+
+/* Contador de seminarios (portada) */
+.contador {
+  text-align: center;
+  font-size: 1.1rem;
+  margin: 1.5rem 0;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  background: rgba(127, 127, 127, 0.12);
+}
+.contador strong { font-size: 1.6rem; }
