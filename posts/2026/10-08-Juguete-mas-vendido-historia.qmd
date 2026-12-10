@@ -2,7 +2,7 @@
 title: "El juguete más vendido de la historia"
 author: "Rodrigo Pastrana"
 date: "2026-10-08"
-numero: 36
+numero: 37
 categories: [2026, hobbies, juguetes, historia]
 revisar: true   # contenido reconstruido, borrar esta línea al revisar
 ---
@@ -16,6 +16,6 @@ Un seminario sobre un hobby (pasatiempo) del expositor: el juguete más vendido 
 
 **Lugar:** Oficina 324, FAMAF
 
-*Seminario #36*
+*Seminario #37*
 
 ## El evento

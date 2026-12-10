@@ -2,7 +2,7 @@
 title: "¿Por qué no hay que invadir Rusia?"
 author: "Agustín Taboada (IFEG)"
 date: "2026-10-29"
-numero: 37
+numero: 38
 categories: [2026, historia, guerra, Rusia]
 ---
 
@@ -15,6 +15,8 @@ categories: [2026, historia, guerra, Rusia]
 
 **Lugar:** Oficina 324, FAMAF
 
-*Seminario #37*
+*Seminario #38*
 
 ## El evento
+
+![](/assets/posts/photos/2026-10-29.jpg){fig-align="center" width="1280"}

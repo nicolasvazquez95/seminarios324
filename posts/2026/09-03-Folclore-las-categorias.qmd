@@ -1,0 +1,23 @@
+---
+title: "El folclore de las categorías"
+author: "Bautista Prioletta"
+date: "2026-09-03"
+numero: 32
+categories: [2026, matemática]
+revisar: true   # contenido reconstruido, borrar esta línea al revisar
+---
+
+## Resumen
+*Resumen pendiente.* Charla de matemática sobre el "folclore" de la teoría de categorías.
+
+## Datos
+
+**Hora:** 14:00 hs
+
+**Lugar:** Oficina 324, FAMAF
+
+*Seminario #32*
+
+## El evento
+
+![](/assets/posts/photos/2026-09-03.jpg){fig-align="center" width="1280"}

@@ -2,7 +2,7 @@
 title: "Las monedas que circularon en el territorio argentino"
 author: "Nicolás Amado (IFEG)"
 date: "2026-09-10"
-numero: 32
+numero: 33
 categories: [2026, historia, numismática, Argentina]
 revisar: true   # contenido reconstruido, borrar esta línea al revisar
 ---
@@ -10,12 +10,18 @@ revisar: true   # contenido reconstruido, borrar esta línea al revisar
 ## Resumen
 Un viaje por las monedas que circularon en el territorio argentino a lo largo de la historia. Habrá muestra: se pide mirar con los ojos y no con los bolsillos.
 
+[Link a la presentación](https://docs.google.com/presentation/d/1v0EI5NfAee6YyUQyh-6BDM2kNYgrr351MPJDPdlbq5M/edit?usp=drivesdk)
+
 ## Datos
 
 **Hora:** 14:00 hs
 
 **Lugar:** Oficina 324, FAMAF
 
-*Seminario #32*
+*Seminario #33*
 
 ## El evento
+
+![](/assets/posts/photos/2026-09-10_1.jpg){fig-align="center" width="1280"}
+
+![](/assets/posts/photos/2026-09-10_2.jpg){fig-align="center" width="640"}

@@ -2,7 +2,7 @@
 title: "10.6 segundos"
 author: "Lic. Gonzalo Angaut (IFEG-FAMAF)"
 date: "2026-09-24"
-numero: 34
+numero: 35
 categories: [2026, fútbol, deportes, historia]
 ---
 
@@ -15,6 +15,6 @@ Volvemos a hablar de fútbol. Ahora, vamos a hablar sobre uno de los goles más 
 
 **Lugar:** Oficina 324, FAMAF
 
-*Seminario #34*
+*Seminario #35*
 
 ## El evento
