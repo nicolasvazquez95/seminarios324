@@ -4,11 +4,12 @@ author: "Marina Palacio (IFEG)"
 date: "2026-06-25"
 numero: 27
 categories: [2026, economía, estafas, animales]
-revisar: true   # contenido reconstruido, borrar esta línea al revisar
 ---
 
 ## Resumen
 Un recorrido por el fascinante mundo de las estafas piramidales y por qué, en la historia de los grandes negocios, a veces un avestruz termina en el centro de la escena. Se aceptan inversores, no se aceptan reembolsos.
+
+[Link a la presentación](../../assets/posts/slides/2026-06-25-estafas-piramidales-avestruces.pdf)
 
 ## Datos
 

@@ -4,11 +4,12 @@ author: "Rodrigo Pastrana"
 date: "2026-10-08"
 numero: 37
 categories: [2026, hobbies, juguetes, historia]
-revisar: true   # contenido reconstruido, borrar esta línea al revisar
 ---
 
 ## Resumen
 Un seminario sobre un hobby (pasatiempo) del expositor: el juguete más vendido de la historia.
+
+[Link a la presentación](../../assets/posts/slides/2026-10-08-puzzles-rubik.pdf)
 
 ## Datos
 

@@ -1,14 +1,15 @@
 ---
-title: "Un musical que adapta una historia antigua"
+title: "EPIC: The Musical, una adaptación de la Odisea"
 author: "Judith Guzmán"
 date: "2026-09-17"
 numero: 34
 categories: [2026, música, teatro, historia]
-revisar: true   # contenido reconstruido, borrar esta línea al revisar
 ---
 
 ## Resumen
-Presentación de un musical que adapta una historia antigua y que a la expositora le gusta mucho. (Título y detalles por confirmar.)
+"EPIC: The Musical" es un musical que adapta el viaje de Odiseo en su regreso a Ítaca después de la guerra de Troya. Si bien está inspirado en la Odisea de Homero, también incorpora sus propias interpretaciones. Fue escrito y compuesto por Jorge Rivera-Herrans, quien comenzó a compartir fragmentos del proyecto en TikTok, plataforma que ayudó a que se volviera viral. El musical está dividido en distintas sagas que recorren las etapas de la travesía de Odiseo. En la presentación se contó un poco de lo que sucede en cada una, acompañándolo con fragmentos de algunas de las canciones favoritas de la expositora, a modo de recomendación: se explora la evolución de Odiseo y cómo las experiencias de esos diez años de viaje lo van transformando, mientras intenta regresar a casa y reencontrarse con su hijo Telémaco y su amada Penélope.
+
+[Link a la presentación](../../assets/posts/slides/2026-09-17-epic-the-musical.pdf)
 
 ## Datos
 
