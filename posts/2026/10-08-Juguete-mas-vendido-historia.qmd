@@ -20,3 +20,6 @@ Un seminario sobre un hobby (pasatiempo) del expositor: el juguete más vendido 
 *Seminario #37*
 
 ## El evento
+
+
+![](/assets/posts/photos/2026-10-08.jpg){fig-align="center" width="800"}

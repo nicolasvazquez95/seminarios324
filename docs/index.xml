@@ -9,7 +9,7 @@
 <link>https://nicolasvazquez95.github.io/seminarios324/</link>
 <atom:link href="https://nicolasvazquez95.github.io/seminarios324/index.xml" rel="self" type="application/rss+xml"/>
 <description>Seminarios de la 324</description>
-<generator>quarto-1.9.37</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Thu, 05 Nov 2026 03:00:00 GMT</lastBuildDate>
 <item>
   <title>La primera boy band de la historia</title>
@@ -108,6 +108,11 @@
 </section>
 <section id="el-evento" class="level2">
 <h2 class="anchored" data-anchor-id="el-evento">El evento</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://nicolasvazquez95.github.io/seminarios324/assets/posts/photos/2026-10-08.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="800"></p>
+</figure>
+</div>
 
 
 </section>
@@ -380,6 +385,16 @@
 </section>
 <section id="el-evento" class="level2">
 <h2 class="anchored" data-anchor-id="el-evento">El evento</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://nicolasvazquez95.github.io/seminarios324/assets/posts/photos/2026-08-20_1.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="480"></p>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://nicolasvazquez95.github.io/seminarios324/assets/posts/photos/2026-08-20_2.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="480"></p>
+</figure>
+</div>
 
 
 </section>
